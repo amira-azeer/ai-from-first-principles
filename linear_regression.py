@@ -80,7 +80,7 @@ print("Coefficient:", lrc.coeffs_)
 print("Intercept:", lrc.intercept)
 print("R2 Score:", lrc.r2score)
 
-print("\nSCIKIT-LEARN MODEL")
+print("SCIKIT-LEARN MODEL")
 print("Coefficient:", sk_model.coef_)
 print("Intercept:", sk_model.intercept_)
 print("R2 Score:", sk_model.score(X_simple, y_simple))
