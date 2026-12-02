@@ -11,10 +11,8 @@ Built to bridge the gap between theoretical machine learning mathematics and pra
 
 ### 📂 Repository Structure
 ```text
-├── linear_regression/
-│   ├── linear_regression.py      # OLS closed-form (Normal Equation) implementation
-├── logistic_regression/
-│   ├── logistic_regression.py    # Binary classification via Gradient Descent & Binary Cross-Entropy
+├── linear_regression.py
+├── logistic_regression.py
 └── README.md
 ```
 ---
